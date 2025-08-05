@@ -1,0 +1,535 @@
+
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apartmaji Mile - Ohrid</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #fceabb, #f8b500);
+      color: #333;
+    }
+    header {
+      background-color: #ffcc70;
+      padding: 20px;
+      text-align: center;
+    }
+    #top-bar {
+      max-width: 800px;
+      margin: 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #fff8dc;
+      border-radius: 12px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    #language-select {
+      font-size: 16px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+    }
+    #wifi-button {
+      background-color: #f8b500;
+      border: none;
+      color: white;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    #wifi-button:hover {
+      background-color: #d99900;
+    }
+    .slideshow-container, .slideshow-attr {
+      position: relative;
+      max-width: 800px;
+      height: 350px;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .slideshow-container img,
+    .slideshow-attr img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      z-index: 0;
+    }
+    .slideshow-container img.active,
+    .slideshow-attr img.active {
+      opacity: 1;
+      z-index: 1;
+    }
+    h2 {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .attraction-list {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .attraction {
+      flex: 1 1 400px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      padding: 10px;
+    }
+    .attraction h3 {
+      margin: 10px 0;
+    }
+    .attraction p {
+      padding: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #fff2c7;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 id="main-title">Dobrodošli v Apartmajih Mile - Ohrid</h1>
+  </header>
+
+  <div id="top-bar">
+    <select id="language-select" aria-label="Izbira jezika">
+      <option value="sl" selected>Slovenščina</option>
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="es">Español</option>
+      <option value="nl">Nederlands</option>
+      <option value="pl">Polski</option>
+      <option value="cs">Čeština</option>
+      <option value="sk">Slovenčina</option>
+      <option value="mk">Македонски</option>
+      <option value="sr">Српски</option>
+      <option value="hr">Hrvatski</option>
+      <option value="ro">Română</option>
+    </select>
+
+    <button id="wifi-button">Poveži se na Wi-Fi</button>
+  </div>
+
+  <h2 id="apt-miki-title">Apartma Miki</h2>
+  <div class="slideshow-container" id="slideshow-miki">
+    <img class="slide-miki active" src="https://drive.google.com/thumbnail?id=1n_0pHs0R47q6YxFBZ9fpOkgchV1InoUB&sz=w1000" alt="Miki 1">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1YEsvB-kD2Jhv9L4gSrN8m_F6_hEW6hMu&sz=w1000"
+ alt="Miki 2">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1ZqSftQXgOhCMkybOv_Mt6cjBytHQaX36&sz=w1000" alt="Miki 3">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=15TnGwWv6qGS0hygdcYVU4nVOZ4GPuSb1&sz=w1000"
+ alt="Miki 4">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1tXxCPYzW1CAaiw-aHxl9saJQaPCUNbAK&sz=w1000"
+ alt="Miki 5">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1AG_UNPkSjuRTVnX7NSr9ZAr6xGX7lE1k&sz=w1000"
+ alt="Miki 6">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1kZ5QgIJQiWnkS8-d778FTbJtv8NoP2_z&sz=w1000"
+ alt="Miki 7">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1Awj2M7TBmMIjGv9qXpZjQf5PYCU83bC6&sz=w1000"
+ alt="Miki 8">
+    <img class="slide-miki" src="https://drive.google.com/thumbnail?id=1m92Zo9nJqGMkV8p1qlYFxNmxnZjY2qA9&sz=w1000"
+ alt="Miki 9">
+  </div>
+
+  <h2 id="apt-irena-title">Apartma Irena</h2>
+  <div class="slideshow-container" id="slideshow-irena">
+    <img class="slide-irena active" src="https://drive.google.com/thumbnail?id=1JWY9uPslInIKWsvMW4r1HIJmt-PYc1Ck&sz=w1000" alt="Irena 1">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=1_wE1YI82TgAAOJK1XWvXYzSQ85IidAPl&sz=w1000" alt="Irena 2">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=1m83p_HY9bOZj8xxuekkQxwCLs8AMerwM&sz=w1000" alt="Irena 3">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=1tOPU5zBcjCDJJk7abdCbVyx9CDTQ08g8&sz=w1000" alt="Irena 4">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=19QE7lvmyTWNue3tewh0nnipf_WuQF1y9&sz=w1000" alt="Irena 5">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=1eVv-iw_xujKMqsYbHVF51l6wG_xH_2cD&sz=w1000" alt="Irena 6">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=1fMuwWFfr61FJDIgpFjl93XqhA-9Y_yxG&sz=w1000" alt="Irena 7">
+    <img class="slide-irena" src="https://drive.google.com/thumbnail?id=1vFsEfHW0_v_D9wXOcwiJEYv4227cT7U9&sz=w1000" alt="Irena 8">
+  </div>
+
+ <section id="attractions">
+    <h2 id="attractions-title">Znamenitosti Ohrida</h2>
+    <div class="attraction-list">
+      <div class="attraction">
+        <h3 id="attr1-title">Ohridsko jezero</h3>
+        <div class="slideshow-attr">
+          <img class="slide-attr1 active" src="https://drive.google.com/thumbnail?id=1Xk_WlZ4OhTAv5tWhkcCQvKtXDb_2wfbh&sz=w1000" />
+          <img class="slide-attr1" src="https://drive.google.com/thumbnail?id=13LvslK_Ek6U18WKFz2GZmcPbu7tiKo7B&sz=w1000" />
+<img class="slide-attr1" src="https://drive.google.com/thumbnail?id=1wyFQrvPGbJVRArn_yjR9uV-I9q3XrESl&sz=w1000" />
+<img class="slide-attr1" src="https://drive.google.com/thumbnail?id=1hnifDKBSsXZCWRnlTt9DeNFuOio_HOW4&sz=w1000" />
+        </div>
+        <p id="attr1-desc">Ohridsko jezero — največje in najpomembnejše naravno jezero v Makedoniji, najstarejše v Evropi in z biološkega vidika najpomembnejši stoječi vodni ekosistem na celini. Odlikuje ga bogata zgodovina, kultura, arheološka najdišča in naravne lepote.</p>
+      </div>
+
+<div class="attraction">
+        <h3 id="attr2-title">Sv. Jovan Kaneo</h3>
+        <div class="slideshow-attr">
+          <img class="slide-attr2 active" src="https://drive.google.com/thumbnail?id=1w_ZQkMg0y-w9BD1LhrKP-nRaFhsQ-sCa&sz=w1000" />
+          <img class="slide-attr2" src="https://drive.google.com/thumbnail?id=1W0NyC7VuwSxMg_cat0Ex5oi1b5LKq5Mz&sz=w1000" />
+<img class="slide-attr2" src="https://drive.google.com/thumbnail?id=1B-SvNEJwJV5Hr8G52yyySLGUcncwjtpd&sz=w1000" />
+<img class="slide-attr2" src="https://drive.google.com/thumbnail?id=10wDPS6hsyWxyjUUvSsrEU96E1v_uDTO8&sz=w1000" />
+        </div>
+        <p id="attr2-desc">Kaneo je najbolj slikovit in najlepši kotiček Ohrida. Majhna pravoslavna cerkev stoji visoko na pečini nad Ohridskim jezerom in jo pripisujejo avtorju Janezovega evangelija, sv. Janezu Teologu. Pravoslavne cerkve se pogosto nahajajo na osupljivih geografskih lokacijah.</p>
+      </div>
+
+<div class="attraction">
+        <h3 id="attr3-title">Samuelova trdnjava</h3>
+        <div class="slideshow-attr">
+          <img class="slide-attr3 active" src="https://drive.google.com/thumbnail?id=1moIbwxP6nMUIlcZF4EZa1i4B0WjLcR-f&sz=w1000" />
+          <img class="slide-attr3" src="https://drive.google.com/thumbnail?id=1Kj3dDc8nWh01W-o5_IUMmtmjIMCzTiod&sz=w1000" />
+<img class="slide-attr3" src="https://drive.google.com/thumbnail?id=1pMqrOa9miVY_u0yWxrTdVeCoIPOmNsnB&sz=w1000" />
+<img class="slide-attr3" src="https://drive.google.com/thumbnail?id=1MG7H4UIjiredF5pGf03XxF91-ir41UVd&sz=w1000" />
+        </div>
+        <p id="attr3-desc">Samuelova trdnjava, simbol mesta, brez katerega si ni mogoče zamisliti njegove urbane fizionomije in zgodovine, je ena največjih srednjeveških utrdb v Makedoniji. Trdnjava s svojimi obzidji in utrjenimi stolpi zavzema celotno Ohridsko vzpetino, ki se dviga do 100 metrov nad gladino jezera. Z vseh strani, z izjemo južne, ki je obrnjena proti jezeru, je mesto zaščiteno z visokim obzidjem in obrambnimi stolpi v dolžini približno treh kilometrov, ki segajo vse do Ohridskega pristanišča.</p>
+      </div>
+
+<div class="attraction">
+        <h3 id="attr4-title">Samostan Sv. Naum</h3>
+        <div class="slideshow-attr">
+          <img class="slide-attr4 active" src="https://drive.google.com/thumbnail?id=10F4KiVNavwPCu1L7x0nEy-k6SdHujGq2&sz=w1000" />
+          <img class="slide-attr4" src="https://drive.google.com/thumbnail?id=1hB3BrOHnntZuyFKBC9_4cskOcFHQpMrm&sz=w1000" />
+<img class="slide-attr4" src="https://drive.google.com/thumbnail?id=1zkJuy0EtifWM6e_gIimASQqi3D4A82VU&sz=w1000" />
+<img class="slide-attr4" src="https://drive.google.com/thumbnail?id=12fObCbLwF7SmYgJxWJHEefVfRxflfgKp&sz=w1000" />
+        </div>
+        <p id="attr4-desc">Sveti Naum je samostan v Makedoniji v bližini mesta Ohrid.  Samostan je iz 11. stoletja in je vreden ogleda. Tudi Ohridsko jezero je zelo blizu (nekaj metrov) s čudovitim razgledom. Po dolgi hoji je najbolje, da se usedete na malico v restavracijo OSTROVO (Otok) s čudovitim okoljem.  Edino plačilo je parkiranje, ki stane 0,80 centov. Prav tako je dobro vedeti, da so tam izviri za polnjenje Ohridskega jezera, lahko pa se zapeljete s čolnom in poskusite čisto vodo z majhnim čolnom.</p>
+      </div>
+
+ <div class="attraction">
+        <h3 id="attr5-title">Muzej Zaliv Kosti</h3>
+        <div class="slideshow-attr">
+          <img class="slide-attr5 active" src="https://drive.google.com/thumbnail?id=1o40Bg3680Te5QS4OyNCl_VqajrOsVjBf&sz=w1000" />
+          <img class="slide-attr5" src="https://drive.google.com/thumbnail?id=1iTF5_K5vU1UgG4KixUW4YdngoZwuWJYd&sz=w1000" />
+<img class="slide-attr5" src="https://drive.google.com/thumbnail?id=1FWkAj6ADEjhMlfoApWIeReiehUvyqe0W&sz=w1000" />
+<img class="slide-attr5" src="https://drive.google.com/thumbnail?id=1KhCAjwGi-LcKBscjeNdoKGYOIhUvSgme&sz=w1000"
+ />
+        </div>
+        <p id="attr5-desc">Muzej na vodi, sicer znan kot Zaliv kosti, je arheološki kompleks, ki se nahaja na mestu izkopavanja Ploca Micov Kamen, blizu Gradishte in Pestani ob ohridski obali. Verodostojna rekonstrukcija koliščarske naselbine, Bay of Bones je zelo priljubljen enodnevni izlet in ena najbolj privlačnih destinacij v Ohridu in Makedoniji.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    // Slideshow funkcija (fade efekt)
+    function createSlideshow(slideClass, interval = 3000) {
+      const slides = document.getElementsByClassName(slideClass);
+      let index = 0;
+      function show() {
+        for (let i = 0; i < slides.length; i++) {
+          slides[i].classList.remove("active");
+        }
+        slides[index].classList.add("active");
+        index = (index + 1) % slides.length;
+        setTimeout(show, interval);
+      }
+      show();
+    }
+
+    createSlideshow("slide-miki");
+    createSlideshow("slide-irena");
+    createSlideshow("slide-attr1");
+    createSlideshow("slide-attr2");
+    createSlideshow("slide-attr3");
+    createSlideshow("slide-attr4");
+    createSlideshow("slide-attr5");
+
+    // Prevodni objekti za vse jezike
+    const translations = {
+      sl: {
+        mainTitle: "Dobrodošli v Apartmajih Mile - Ohrid",
+        wifi: "Klikni za Wi-Fi",
+        aptMiki: "Apartma Miki",
+        aptIrena: "Apartma Irena",
+        attractionsTitle: "Znamenitosti Ohrida",
+	attr1Title: "Ohridsko Jezero",
+        attr1Desc: "Ohridsko jezero — največje in najpomembnejše naravno jezero v Makedoniji, najstarejše v Evropi in z biološkega vidika najpomembnejši stoječi vodni ekosistem na celini. Odlikuje ga bogata zgodovina, kultura, arheološka najdišča in naravne lepote.",
+	attr2Title: "Sv. Jovan Kaneo",
+        attr2Desc: "Kaneo je najbolj slikovit in najlepši kotiček Ohrida. Majhna pravoslavna cerkev stoji visoko na pečini nad Ohridskim jezerom in jo pripisujejo avtorju Janezovega evangelija, sv. Janezu Teologu. Pravoslavne cerkve se pogosto nahajajo na osupljivih geografskih lokacijah.",
+        attr3Title: "Samuelova trdnjava",
+        attr4Title: "Sveti Naum",
+        attr3Desc: "Samuelova trdnjava, simbol mesta, brez katerega si ni mogoče zamisliti njegove urbane fizionomije in zgodovine, je ena največjih srednjeveških utrdb v Makedoniji. Trdnjava s svojimi obzidji in utrjenimi stolpi zavzema celotno Ohridsko vzpetino, ki se dviga do 100 metrov nad gladino jezera. Z vseh strani, z izjemo južne, ki je obrnjena proti jezeru, je mesto zaščiteno z visokim obzidjem in obrambnimi stolpi v dolžini približno treh kilometrov, ki segajo vse do Ohridskega pristanišča.",
+        attr4Desc: "Sveti Naum je samostan v Makedoniji v bližini mesta Ohrid.  Samostan je iz 11. stoletja in je vreden ogleda. Tudi Ohridsko jezero je zelo blizu (nekaj metrov) s čudovitim razgledom. Po dolgi hoji je najbolje, da se usedete na malico v restavracijo OSTROVO (Otok) s čudovitim okoljem.  Edino plačilo je parkiranje, ki stane 0,80 centov. Prav tako je dobro vedeti, da so tam izviri za polnjenje Ohridskega jezera, lahko pa se zapeljete s čolnom in poskusite čisto vodo z majhnim čolnom.",
+        attr5Title: "Muzej Zaliv Kosti",
+        attr5Desc: "Muzej na vodi, sicer znan kot Zaliv kosti, je arheološki kompleks, ki se nahaja na mestu izkopavanja Ploca Micov Kamen, blizu Gradishte in Pestani ob ohridski obali. Verodostojna rekonstrukcija koliščarske naselbine, Bay of Bones je zelo priljubljen enodnevni izlet in ena najbolj privlačnih destinacij v Ohridu in Makedoniji.",
+      },
+      en: {
+        mainTitle: "Welcome to Apartments Mile - Ohrid",
+        wifi: "Click for Wi-Fi",
+        aptMiki: "Apartment Miki",
+        aptIrena: "Apartment Irena",
+        attractionsTitle: "Ohrid Attractions",
+	attr1Title: "Lake Ohrid",
+        attr1Desc: "Lake Ohrid — the largest and most important natural lake in Macedonia, the oldest in Europe, and the most biologically important standing water ecosystem on the continent. It is characterized by a rich history, culture, archaeological sites, and natural beauty.",
+	attr2Title: "St. John Kaneo",
+        attr2Desc: "Kaneo is the most picturesque and beautiful corner of Ohrid. The small Orthodox church stands high on a cliff above Lake Ohrid and is attributed to the author of the Gospel of John, St. John the Theologian. Orthodox churches are often located in stunning geographical locations.",
+        attr3Title: "Samuel's Fortress",
+        attr4Title: "Saint Naum",
+        attr3Desc: "Samuel's Fortress, a symbol of the city, without which it is impossible to imagine its urban physiognomy and history, is one of the largest medieval fortresses in Macedonia. The fortress, with its walls and fortified towers, occupies the entire Ohrid hill, which rises up to 100 meters above the surface of the lake. On all sides, except the southern one, which faces the lake, the city is protected by high walls and defensive towers, approximately three kilometers long, extending all the way to the Ohrid port.",
+        attr4Desc: "Sveti Naum is a monastery in Macedonia near the city of Ohrid. The monastery dates back to the 11th century and is worth a visit. Lake Ohrid is also very close (a few meters) with a beautiful view. After a long walk, it is best to sit down for a snack at the restaurant OSTROVO (Island) with a beautiful setting. The only payment is parking, which costs 0.80 cents. It is also good to know that there are springs there to fill Lake Ohrid, and you can take a boat ride and taste the clear water with a small boat.",
+        attr5Title: "Bay of Bones Museum",
+        attr5Desc: "The Floating Museum, otherwise known as the Bay of Bones, is an archaeological complex located at the excavation site of Ploca Micov Kamen, near Gradishte and Pestana on the Ohrid coast. An authentic reconstruction of a pile-dwelling settlement, the Bay of Bones is a very popular day trip and one of the most attractive destinations in Ohrid and Macedonia.",
+      },
+      de: {
+        mainTitle: "Willkommen in den Apartments Mile - Ohrid",
+        wifi: "Klicken für WI-FI",
+        aptMiki: "Apartment Miki",
+        aptIrena: "Apartment Irena",
+        attractionsTitle: "Sehenswürdigkeiten in Ohrid",
+	attr1Title: "Ohridsee",
+        attr1Desc: "Der Ohridsee ist der größte und bedeutendste natürliche See Mazedoniens, der älteste Europas und das biologisch bedeutendste stehende Gewässer-Ökosystem des Kontinents. Er zeichnet sich durch eine reiche Geschichte, Kultur, archäologische Stätten und natürliche Schönheit aus.",
+	attr2Title: "Der heilige Johannes von Kaneo",
+        attr2Desc: "Kaneo ist die malerischste und schönste Ecke von Ohrid. Die kleine orthodoxe Kirche steht hoch oben auf einer Klippe über dem Ohridsee und wird dem Autor des Johannesevangeliums, dem Heiligen Johannes dem Theologen, zugeschrieben. Orthodoxe Kirchen befinden sich oft an atemberaubenden geografischen Standorten.",
+        attr3Title: "Samuels Festung",
+        attr4Title: "Heiliger Naum",
+        attr3Desc: "Die Samuel-Festung, ein Symbol der Stadt, ohne das man sich ihre städtische Physiognomie und Geschichte nicht vorstellen kann, ist eine der größten mittelalterlichen Festungen in Mazedonien. Die Festung mit ihren Mauern und Wehrtürmen nimmt den gesamten Ohrid-Hügel ein, der sich bis zu 100 Meter über die Oberfläche des Sees erhebt. Auf allen Seiten, mit Ausnahme der südlichen, die dem See zugewandt ist, ist die Stadt durch hohe Mauern und Wehrtürme geschützt, die etwa drei Kilometer lang sind und sich bis zum Ohrid-Hafen erstrecken.",
+        attr4Desc: "Sveti Naum ist ein Kloster in Mazedonien in der Nähe der Stadt Ohrid. Das Kloster stammt aus dem 11. Jahrhundert und ist einen Besuch wert. Der Ohridsee ist ebenfalls ganz in der Nähe (nur wenige Meter entfernt) und bietet eine wunderschöne Aussicht. Nach einem langen Spaziergang empfiehlt es sich, im Restaurant OSTROVO (Insel) mit seiner wunderschönen Umgebung einen Snack zu sich zu nehmen. Die einzige Gebühr ist das Parken, das 0,80 Cent kostet. Gut zu wissen ist auch, dass es dort Quellen gibt, die den Ohridsee füllen, und dass man eine Bootsfahrt machen und das klare Wasser mit einem kleinen Boot probieren kann.",
+	attr5Title: "Bay of Bones Museum",
+        attr5Desc: "Das schwimmende Museum, auch bekannt als die Bucht der Knochen, ist ein archäologischer Komplex an der Ausgrabungsstätte von Ploca Micov Kamen, in der Nähe von Gradishte und Pestana an der Ohridküste. Als authentische Rekonstruktion einer Pfahlbausiedlung ist die Bucht der Knochen ein sehr beliebtes Tagesausflugsziel und eines der attraktivsten Ziele in Ohrid und Mazedonien.",
+      },
+      fr: {
+        mainTitle: "Bienvenue aux appartements Mile - Ohrid",
+        wifi: "Cliquez pour le WI-FI",
+        aptMiki: "Appartement Miki",
+        aptIrena: "Appartement Irena",
+        attractionsTitle: "Attractions d'Ohrid",
+	attr1Title: "Lac d'Ohrid",
+        attr1Desc: "Le lac d'Ohrid est le plus grand et le plus important lac naturel de Macédoine, le plus ancien d'Europe et l'écosystème d'eau stagnante le plus important du continent sur le plan biologique. Il se caractérise par une histoire, une culture, des sites archéologiques et une beauté naturelle riches.",
+	attr2Title: "Saint Jean de Kaneo",
+        attr2Desc: "Kaneo est le coin le plus pittoresque et le plus beau d'Ohrid. La petite église orthodoxe se dresse sur une falaise surplombant le lac d'Ohrid et est attribuée à l'auteur de l'Évangile selon Jean, saint Jean le Théologien. Les églises orthodoxes sont souvent situées dans des lieux géographiques exceptionnels.",
+        attr3Title: "La forteresse de Samuel",
+        attr4Title: "Saint Naum",
+        attr3Desc: "La forteresse Samuel, symbole de la ville sans lequel sa physionomie urbaine et son histoire seraient inimaginables, est l'une des plus grandes forteresses médiévales de Macédoine. Avec ses remparts et ses tours défensives, elle occupe toute la colline d'Ohrid, qui culmine à 100 mètres au-dessus du lac. De tous côtés, à l'exception du côté sud, qui fait face au lac, la ville est protégée par de hauts remparts et des tours défensives, longs d'environ trois kilomètres et s'étendant jusqu'au port d'Ohrid.",
+        attr4Desc: "Sveti Naum est un monastère macédonien près d'Ohrid. Datant du XIe siècle, il mérite une visite. Le lac d'Ohrid est également tout proche (à quelques mètres seulement) et offre une vue magnifique. Après une longue promenade, il est recommandé de prendre un en-cas au restaurant Ostrovo (l'Île) et de profiter de son cadre magnifique. Le seul supplément est le parking, qui coûte 0,80 centime d'euro. Il est également bon de savoir que le lac d'Ohrid est alimenté par des sources et que vous pouvez faire une promenade en bateau pour profiter de ses eaux claires.",
+	attr5Title: "Musée de la Baie des Os",
+        attr5Desc: "Le Musée flottant, également connu sous le nom de Baie des Os, est un complexe archéologique situé sur le site archéologique de Ploca Micov Kamen, près de Gradishte et de Pestana, sur la côte d'Ohrid. Reconstitution authentique d'un site palafittique, la Baie des Os est une destination d'excursion d'une journée très prisée et l'une des plus attrayantes d'Ohrid et de Macédoine.",
+
+      },
+      it: {
+        mainTitle: "Benvenuti agli Appartamenti Mile - Ohrid",
+        wifi: "Clicca per il Wi-Fi",
+        aptMiki: "Appartamento Miki",
+        aptIrena: "Appartamento Irena",
+        attractionsTitle: "Attrazioni di Ohrid",
+	attr1Title: "Lago di Ocrida",
+        attr1Desc: "Il lago di Ocrida è il più grande e importante lago naturale della Macedonia, il più antico d'Europa e l'ecosistema di acqua stagnante più importante dal punto di vista biologico del continente. È caratterizzato da una ricca storia, cultura, siti archeologici e bellezze naturali.",
+	attr2Title: "San Giovanni di Kaneo",
+        attr2Desc: "Kaneo è l'angolo più pittoresco e bello di Ohrid. La piccola chiesa ortodossa sorge su una scogliera che domina il lago di Ohrid ed è attribuita all'autore del Vangelo secondo Giovanni, San Giovanni il Teologo. Le chiese ortodosse si trovano spesso in posizioni geografiche eccezionali.",
+        attr3Title: "La fortezza di Samuele",
+        attr4Title: "San Naum",
+        attr3Desc:"La Fortezza di Samuele, simbolo della città senza la quale la sua fisionomia urbana e la sua storia sarebbero inimmaginabili, è una delle più grandi fortezze medievali della Macedonia. Con i suoi bastioni e le sue torri difensive, occupa l'intera collina di Ohrid, che si erge a 100 metri sopra il lago. Su tutti i lati, tranne il lato meridionale, che si affaccia sul lago, la città è protetta da alti bastioni e torri difensive, lunghi circa tre chilometri e che si estendono fino al porto di Ohrid.",
+        attr4Desc: "Sveti Naum è un monastero macedone vicino a Ohrid. Risalente all'XI secolo, merita sicuramente una visita. Anche il lago di Ohrid è molto vicino (a pochi metri) e offre una vista magnifica. Dopo una lunga passeggiata, si consiglia di fare uno spuntino al ristorante Ostrovo (Isola) e godersi i suoi splendidi dintorni. L'unico costo aggiuntivo è il parcheggio, che costa 0,80 centesimi di euro. È anche utile sapere che il lago di Ohrid è alimentato da sorgenti ed è possibile fare un giro in barca per ammirare le sue acque limpide.",
+	attr5Title: "Museo della Baia delle Ossa",
+        attr5Desc: "Il Museo Galleggiante, noto anche come Baia delle Ossa, è un complesso archeologico situato nel sito archeologico di Ploca Micov Kamen, vicino a Gradishte e Pestana, sulla costa di Ohrid. Ricostruzione autentica di un sito palafitticolo, la Baia delle Ossa è una popolare meta per gite di un giorno e una delle più suggestive di Ohrid e della Macedonia.",
+      },
+      es: {
+        mainTitle: "Bienvenidos a Apartamentos Mile - Ohrid",
+        wifi: "Haga clic para Wi-Fi",
+        aptMiki: "Apartamento Miki",
+        aptIrena: "Apartamento Irena",
+        attractionsTitle: "Atracciones de Ohrid",
+	attr1Title: "Lago Ohrid",
+        attr1Desc: "El lago Ohrid es el lago natural más grande e importante de Macedonia, el más antiguo de Europa y el ecosistema de agua estancada de mayor importancia biológica del continente. Se caracteriza por su rica historia, cultura, yacimientos arqueológicos y belleza natural.",
+	attr2Title: "San Juan de Kaneo",
+        attr2Desc: "Kaneo es el rincón más pintoresco y hermoso de Ohrid. La pequeña iglesia ortodoxa se alza sobre un acantilado con vistas al lago Ohrid y se atribuye al autor del Evangelio según San Juan, San Juan el Teólogo. Las iglesias ortodoxas suelen encontrarse en ubicaciones geográficas excepcionales.",
+        attr3Title: "La fortaleza de Samuel",
+        attr4Title: "San Naum",
+        attr3Desc: "La Fortaleza de Samuel, símbolo de la ciudad sin el cual su fisonomía urbana e historia serían inimaginables, es una de las mayores fortalezas medievales de Macedonia. Con sus bastiones y torres defensivas, ocupa toda la colina de Ohrid, que se alza 100 metros sobre el lago. En todos sus lados, excepto en el sur, que da al lago, la ciudad está protegida por altos bastiones y torres defensivas, de aproximadamente tres kilómetros de largo, que se extienden hasta el puerto de Ohrid.",
+        attr4Desc: "San Naum es un monasterio macedonio cerca de Ohrid. Data del siglo XI y sin duda merece la pena visitarlo. El lago Ohrid también está muy cerca (a pocos metros) y ofrece magníficas vistas. Tras un largo paseo, recomendamos tomar un aperitivo en el restaurante Ostrovo (Isla) y disfrutar del hermoso entorno. El único coste adicional es el aparcamiento, que cuesta 0,80 céntimos de euro. Cabe destacar que el lago Ohrid se alimenta de manantiales y se puede dar un paseo en barco para admirar sus aguas cristalinas.",
+	attr5Title: "Museo de la Bahía de los Huesos",
+        attr5Desc: "El Museo Flotante, también conocido como la Bahía de los Huesos, es un complejo arqueológico ubicado en el yacimiento arqueológico de Ploca Micov Kamen, cerca de Gradishte y Pestana, en la costa de Ohrid. Una auténtica reconstrucción de un sitio de palafitos, la Bahía de los Huesos es un destino popular para excursiones de un día y uno de los más pintorescos de Ohrid y Macedonia.",
+      },
+      nl: {
+        mainTitle: "Welkom bij Appartementen Mile - Ohrid",
+        wifi: "Klik voor WI-FI",
+        aptMiki: "Appartement Miki",
+        aptIrena: "Appartement Irena",
+        attractionsTitle: "Bezienswaardigheden in Ohrid",
+	attr1Title: "Meer van Ohrid",
+        attr1Desc: "Het Meer van Ohrid is het grootste en belangrijkste natuurlijke meer van Macedonië, het oudste van Europa en het biologisch belangrijkste stilstaandewaterecosysteem van het continent. Het wordt gekenmerkt door zijn rijke geschiedenis, cultuur, archeologische vindplaatsen en natuurlijke schoonheid.",
+	attr2Title: "Sint Johannes van Kaneo",
+        attr2Desc: "Kaneo is de meest pittoreske en mooiste hoek van Ohrid. De kleine orthodoxe kerk staat op een klif met uitzicht op het Meer van Ohrid en wordt toegeschreven aan de auteur van het Evangelie van Johannes, Johannes de Theoloog. Orthodoxe kerken zijn vaak te vinden op uitzonderlijke geografische locaties.",
+        attr3Title: "Samuëls fort",
+        attr4Title: "Sint Naum",
+        attr3Desc: "Het Fort van Samuel, een symbool van de stad zonder welke haar stedelijke gelaatstrekken en geschiedenis ondenkbaar zouden zijn, is een van de grootste middeleeuwse forten in Macedonië. Met zijn bastions en verdedigingstorens beslaat het de gehele Ohridheuvel, die 100 meter boven het meer uitsteekt. Aan alle kanten, behalve de zuidkant, die naar het meer uitkijkt, wordt de stad beschermd door hoge bastions en verdedigingstorens van ongeveer drie kilometer lang, die zich uitstrekken tot aan de haven van Ohrid.",
+        attr4Desc: "Sint-Naum is een Macedonisch klooster vlakbij Ohrid. Het dateert uit de 11e eeuw en is zeker een bezoek waard. Het Meer van Ohrid ligt ook vlakbij (slechts een paar meter) en biedt een prachtig uitzicht. Na een lange wandeling raden we aan om een hapje te eten in restaurant Ostrovo (eiland) en te genieten van de prachtige omgeving. De enige extra kosten zijn parkeren, dat 0,80 eurocent kost. Het is vermeldenswaard dat het Meer van Ohrid gevoed wordt door bronnen, en u kunt een boottocht maken om het kristalheldere water te bewonderen.",
+	attr5Title: "Baai van Botten Museum",
+        attr5Desc: "Het Drijvende Museum, ook wel bekend als de Baai van de Botten, is een archeologisch complex op de archeologische vindplaats Ploca Micov Kamen, vlakbij Gradishte en Pestana, aan de kust van Ohrid. De Baai van de Botten, een authentieke reconstructie van een paalwoning, is een populaire bestemming voor een dagje uit en een van de meest pittoreske plekken in Ohrid en Macedonië.",
+      },
+      pl: {
+        mainTitle: "Witamy w Apartamentach Mile - Ohrid",
+        wifi: "Kliknij, aby uzyskać dostęp do Wi-Fi",
+        aptMiki: "Apartament Miki",
+        aptIrena: "Apartament Irena",
+        attractionsTitle: "Atrakcje Ohridu",
+	attr1Title: "Jezioro Ochrydzkie",
+        attr1Desc: "Jezioro Ochrydzkie to największe i najważniejsze naturalne jezioro w Macedonii, najstarsze w Europie i najistotniejszy biologicznie ekosystem wód stojących na kontynencie. Charakteryzuje się bogatą historią, kulturą, stanowiskami archeologicznymi i naturalnym pięknem.",
+        attr2Title: "Święty Jan z Kaneo",
+        attr2Desc: "Kaneo to najbardziej malowniczy i piękny zakątek Ochrydy. Niewielka cerkiew prawosławna stoi na klifie z widokiem na Jezioro Ochrydzkie i jest przypisywana autorowi Ewangelii św. Jana, Janowi Teologowi. Cerkwie prawosławne często znajdują się w wyjątkowych lokalizacjach geograficznych.",
+        attr3Title: "Twierdza Samuela",
+        attr4Title: "Święty Naum",
+        attr3Desc: "Twierdza Samuela, symbol miasta, bez którego jego urbanistyczny charakter i historia byłyby nie do pomyślenia, jest jedną z największych średniowiecznych twierdz w Macedonii. Z bastionami i wieżami obronnymi, pokrywa całe Wzgórze Ochrydzkie, wznoszące się 100 metrów nad jeziorem. Ze wszystkich stron, z wyjątkiem strony południowej, zwróconej ku jezioru, miasto chronią wysokie bastiony i wieże obronne o długości około trzech kilometrów, ciągnące się aż do portu w Ochrydzie.",
+        attr4Desc: "Klasztor św. Nauma to macedoński klasztor położony niedaleko Ochrydy. Jego historia sięga XI wieku i zdecydowanie warto go odwiedzić. Jezioro Ochrydzkie znajduje się w pobliżu (zaledwie kilka metrów) i oferuje piękne widoki. Po długim spacerze polecamy coś przekąsić w restauracji Ostrovo (Wyspa) i rozkoszować się piękną okolicą. Jedynym dodatkowym kosztem jest parking, który kosztuje 0,80 €. Warto zauważyć, że Jezioro Ochrydzkie jest zasilane źródłami, a po krystalicznie czystej wodzie można wybrać się na wycieczkę łodzią.",
+        attr5Title: "Muzeum Zatoki Kości",
+        attr5Desc: "Pływające Muzeum, znane również jako Zatoka Kości, to kompleks archeologiczny położony na stanowisku archeologicznym Ploca Micov Kamen, niedaleko Gradiszte i Pestany, na wybrzeżu ochrydzkim. Zatoka Kości, autentyczna rekonstrukcja osady palowej, jest popularnym celem jednodniowych wycieczek i jednym z najbardziej malowniczych miejsc w Ochrydzie i Macedonii.",
+      },
+      cs: {
+        mainTitle: "Vítejte v apartmánech Mile - Ohrid",
+        wifi: "Klikněte pro přístup k Wi-Fi",
+        aptMiki: "Apartmán Miki",
+        aptIrena: "Apartmán Irena",
+        attractionsTitle: "Památky Ohridu",
+        attr1Title: "Ochridské jezero",
+        attr1Desc: "Ochridské jezero je největší a nejvýznamnější přírodní jezero v Makedonii, nejstarší v Evropě a biologicky nejvýznamnější ekosystém stojaté vody na kontinentu. Vyznačuje se bohatou historií, kulturou, archeologickými nalezišti a přírodními krásami.",
+        attr2Title: "Svatý Jan z Kanea",
+        attr2Desc: "Kaneo je nejmalebnější a nejkrásnější kout Ochridu. Malý pravoslavný kostel stojí na útesu s výhledem na Ochridské jezero a je připisován autorovi Janova evangelia, Janu Teologovi. Pravoslavné kostely se často nacházejí na jedinečných geografických místech.",
+        attr3Title: "Samuelova pevnost",
+        attr4Title: "Svatý Naum",
+        attr3Desc: "Samuelova pevnost, symbol města, bez kterého by jeho městský charakter a historie byly nemyslitelné, je jednou z největších středověkých pevností v Makedonii. Svými baštami a obrannými věžemi pokrývá celý Ochridský vrch, tyčící se 100 metrů nad jezerem. Ze všech stran, kromě jižní strany obrácené k jezeru, je město chráněno vysokými baštami a obrannými věžemi, dlouhými přibližně tři kilometry, táhnoucími se až k ochridskému přístavu.",
+        attr4Desc: "Klášter sv. Nauma je makedonský klášter nacházející se nedaleko Ochridu. Jeho historie sahá až do 11. století a rozhodně stojí za návštěvu. Nedaleko (jen pár metrů) se nachází Ochridské jezero, které nabízí krásné výhledy. Po dlouhé procházce doporučujeme zajít si na něco k jídlu do restaurace Ostrovo (Ostrov) a užít si krásné okolí. Jediným dodatečným poplatkem je parkování, které stojí 0,80 €. Za zmínku stojí, že Ochridské jezero je napájeno prameny a můžete se vydat na výlet lodí po křišťálově čisté vodě.",
+        attr5Title: "Muzeum Zátoky kostí",
+        attr5Desc: "Plovoucí muzeum, známé také jako Zátoka kostí, je archeologický komplex nacházející se na archeologickém nalezišti Ploca Micov Kamen, nedaleko Gradište a Peštany na pobřeží Ochridu. Zátoka kostí, autentická rekonstrukce kůlového sídliště, je oblíbeným cílem jednodenních výletů a jedním z nejmalebnějších míst v Ochridu a Makedonii.",
+      },
+      sk: {
+        mainTitle: "Vitajte v Apartmánoch Mile - Ohrid",
+        wifi: "Kliknite pre prístup k Wi-Fi",
+        aptMiki: "Apartmán Miki",
+        aptIrena: "Apartmán Irena",
+        attractionsTitle: "Pamiatky Ohridu",
+        attr1Title: "Ochridské jazero",
+        attr1Desc: "Ochridské jazero je najväčšie a najvýznamnejšie prírodné jazero v Macedónsku, najstaršie v Európe a biologicky najvýznamnejší ekosystém stojatej vody na kontinente. Vyznačuje sa bohatou históriou, kultúrou, archeologickými náleziskami a prírodnými krásami.",
+        attr2Title: "Svätý Ján z Kanea",
+        attr2Desc: "Kaneo je najmalebnejší a najkrajší kút Ochridu. Malý pravoslávny kostol stojí na útese s výhľadom na Ochridské jazero a je pripisovaný autorovi Jánovho evanjelia, Jánovi Teológovi. Pravoslávne kostoly sa často nachádzajú na jedinečných geografických miestach.",
+        attr3Title: "Samuelova pevnosť",
+        attr4Title: "Svätý Naum",
+        attr3Desc: "Samuelova pevnosť, symbol mesta, bez ktorého by jeho mestský charakter a história boli nemysliteľné, je jednou z najväčších stredovekých pevností v Macedónsku. Svojimi baštami a obrannými vežami pokrýva celý Ochridský vrch, týčiaci sa 100 metrov nad jazerom. Zo všetkých strán, okrem južnej strany obráca obrannými vežami, dlhými približne tri kilometre, tiahnucimi sa až k ochridskému prístavu.",
+        attr4Desc: "Kláštor sv. Nauma je macedónsky kláštor nachádzajúci sa neďaleko Ochridu. Jeho história siaha až do 11. storočia a rozhodne stojí za návštevu. Neďaleko (len pár metrov) sa nachádza Ochridské jazero, ktoré ponúka krásne výhľady. Po dlhej prechádzke odporúčame zájsť si na niečo k jedlu do reštaurácie. Jediným dodatočným poplatkom je parkovanie, ktoré stojí 0,80 €. Za zmienku stojí, že Ochridské jazero je napájané prameňmi a môžete sa vydať na výlet loďou po krištáľovo čistej vode.",
+        attr5Title: "Múzeum Zátoky kostí",
+        attr5Desc: "Plávajúce múzeum, známe tiež ako Zátoka kostí, je archeologický komplex nachádzajúci sa na archeologickom nálezisku Ploca Micov Kamen, neďaleko Gradište a Peštany na pobreží Ochridu. Zátoka kostí, autentická rekonštrukcia kôlového sídliska, je obľúbeným cieľom jednodňových výletov a jedným z najmalejších výletov.",
+      },
+      mk: {
+        mainTitle: "Добредојдовте во Апартмани Миле - Охрид",
+        wifi: "Кликнете за Wi-Fi",
+        aptMiki: "Апартман Мики",
+        aptIrena: "Апартман Ирена",
+        attractionsTitle: "Значајни места во Охрид",
+        attr1Title: "Охридско Езеро",
+        attr1Desc: "Охридското Езеро е најголемото и најважното природно езеро во Македонија, најстарото во Европа и биолошки најзначајниот екосистем на стоечки води на континентот. Се карактеризира со богата историја, култура, археолошки локалитети и природна убавина.",
+        attr2Title: "Свети Јован Канео",
+        attr2Desc: "Канео е најживописниот и најубав агол на Охрид. Малата православна црква се наоѓа на карпа со поглед на Охридското Езеро и му се припишува на авторот на Евангелието по Јован, Јован Богослов. Православните цркви често се наоѓаат на уникатни географски локации.",
+        attr3Title: "Самуиловата тврдина",
+        attr4Title: "Свети Наум",
+        attr3Desc: "Самуиловата тврдина, симболот на градот, без која неговиот урбан карактер и историја би биле незамисливи, е една од најголемите средновековни тврдини во Македонија. Со своите бастиони и одбранбени кули, таа го покрива целиот Охридски рид, кој се издига 100 метри над езерото. Од сите страни, освен јужната страна, е опкружена со одбранбени кули, долги приближно три километри, кои се протегаат сè до охридското пристаниште.",
+        attr4Desc: "Манастирот Свети Наум е македонски манастир кој се наоѓа во близина на Охрид. Неговата историја датира од 11 век и дефинитивно вреди да се посети. Во близина (на само неколку метри) се наоѓа Охридското Езеро, кое нуди прекрасен поглед. По долга прошетка, препорачуваме да одите во ресторан за нешто да јадете. Единствената дополнителна такса е паркингот, кој чини 0,80 евра. Вреди да се напомене дека Охридското Езеро се напојува од извори и можете да направите патување со брод по кристално чистата вода.",
+        attr5Title: "Музеј Заливот на коските",
+        attr5Desc: "Пловечкиот музеј, познат и како Заливот на коските, е археолошки комплекс кој се наоѓа на археолошкото наоѓалиште Плоча Мицов Камен, во близина на Градиште и Пештани на охридскиот брег. Заливот на коските, автентична реконструкција на наколна куќа, е популарна дестинација за еднодневни излети и една од најмалите екскурзии.",
+      },
+      sr: {
+        mainTitle: "Добродошли у Апартмане Миле - Охрид",
+        wifi: "Кликните за Wi-Fi",
+        aptMiki: "Апартман Мики",
+        aptIrena: "Апартман Ирена",
+        attractionsTitle: "Aтракције у Охриду",
+        attr1Title: "Охридско језеро",
+        attr1Desc: "Охридско језеро је највеће и најважније природно језеро у Македонији, најстарије у Европи и биолошки најзначајнији екосистем стајаће воде на континенту. Карактерише га богата историја, култура, археолошка налазишта и природне лепоте.",
+        attr2Title: "Свети Јован Канео",
+        attr2Desc: "Канео је најживописнији и најлепши кутак Охрида. Мала православна црква налази се на литици са погледом на Охридско језеро и приписује се аутору Јеванђеља по Јовану, Јовану Богослову. Православне цркве се често налазе на јединственим географским локацијама.",
+        attr3Title: "Самуилова тврђава",
+        attr4Title: "Свети Наум",
+        attr3Desc: "Самуилова тврђава, симбол града, без којег би његов урбани карактер и историја били незамисливи, једна је од највећих средњовековних тврђава у Македонији. Својим бастионима и одбрамбеним кулама покрива цело Охридско брдо, које се уздиже 100 метара изнад језера. Са свих страна, осим јужне, окружен је одбрамбеним кулама, дугим приближно три километра, које се протежу све до охридске луке.",
+        attr4Desc: "Манастир Светог Наума је македонски манастир који се налази у близини Охрида. Његова историја датира из 11. века и свакако вреди посетити. У близини (само неколико метара) налази се Охридско језеро, које пружа прелеп поглед. После дуге шетње, препоручујемо да одете у ресторан на нешто за јело. Једина додатна накнада је паркинг, који кошта 0,80 евра. Вреди напоменути да се Охридско језеро напаја изворима и да можете кренути на вожњу бродом по кристално чистој води.",
+        attr5Title: "Музеј Залив костију",
+        attr5Desc: "Плутајући музеј, познат и као Залив костију, је археолошки комплекс који се налази на археолошком локалитету Плоча Мицов камен, близу Градишта и Пештана на Охридској обали. Залив костију, аутентична реконструкција куће на сојеницама, популарна је дестинација за једнодневне излете и један од најмањих излета.",
+      },
+      hr: {
+        mainTitle: "Dobrodošli u Apartmane Mile - Ohrid",
+        wifi: "Kliknite za Wi-Fi",
+        aptMiki: "Apartman Miki",
+        aptIrena: "Apartman Irena",
+        attractionsTitle: "Atrakcije Ohrida",
+        attr1Title: "Ohridsko jezero",
+        attr1Desc: "Ohridsko jezero je najveće i najvažnije prirodno jezero u Makedoniji, najstarije u Europi i biološki najznačajniji ekosustav stajaće vode na kontinentu. Karakterizira ga bogata povijest, kultura, arheološka nalazišta i prirodne ljepote.",
+        attr2Title: "Sveti Jovan Kaneo",
+        attr2Desc: "Kaneo je najslikovitiji i najljepši kutak Ohrida. Mala pravoslavna crkva nalazi se na litici s pogledom na Ohridsko jezero i pripisuje se autoru Evanđelja po Ivanu, Ivanu Bogoslovu. Pravoslavne crkve često se nalaze na jedinstvenim geografskim lokacijama.",
+        attr3Title: "Samuilova tvrđava",
+        attr4Title: "Sveti Naum",
+        attr3Desc: "Samuelova tvrđava, simbol grada, bez kojeg bi njegov urbani karakter i povijest bili nezamislivi, jedna je od najvećih srednjovjekovnih tvrđava u Makedoniji. Svojim bastionima i obrambenim kulama pokriva cijelo Ohridsko brdo, koje se uzdiže 100 metara iznad jezera. Sa svih strana, osim južne, okružen je obrambenim kulama, dugim otprilike tri kilometra, koje se protežu sve do Ohridske luke.",
+        attr4Desc: "Manastir Svetog Nauma je makedonski manastir koji se nalazi u blizini Ohrida. Njegova povijest seže u 11. stoljeće i svakako ga vrijedi posjetiti. U blizini (samo nekoliko metara) nalazi se Ohridsko jezero koje nudi prekrasan pogled. Nakon duge šetnje preporučujemo odlazak u restoran na nešto za jelo. Jedina dodatna naknada je parking, koji košta 0,80 eura. Vrijedi napomenuti da se Ohridsko jezero napaja izvorima i možete se provozati brodom po kristalno čistoj vodi.",
+        attr5Title: "Muzej Zaljev kostiju",
+        attr5Desc: "Plutajući muzej, poznat i kao Zaljev kostiju, arheološki je kompleks koji se nalazi na arheološkom nalazištu Ploča Micov Kamen, u blizini Gradišta i Peštana na ohridskoj obali. Zaljev kostiju, autentična rekonstrukcija kuće na stupovima, popularno je odredište za jednodnevne izlete i jedan od najmanjih izleta.",
+      },
+      ro: {
+        mainTitle: "Bine ați venit la Apartamente Mile - Ohrid",
+        wifi: "Click pentru Wi-Fi",
+        aptMiki: "Apartament Miki",
+        aptIrena: "Apartament Irena",
+        attractionsTitle: "Atracții din Ohrid",
+        attr1Title: "Lacul Ohrida",
+        attr1Desc: "Lacul Ohrid este cel mai mare și mai important lac natural din Macedonia, cel mai vechi din Europa și cel mai semnificativ ecosistem de apă stătătoare din punct de vedere biologic de pe continent. Se caracterizează printr-o istorie bogată, cultură, situri arheologice și frumusețe naturală.",
+        attr2Title: "Sfântul Ioan de Kaneo",
+        attr2Desc: "Kaneo este cel mai pitoresc și frumos colț al orașului Ohrida. Mica biserică ortodoxă este situată pe o stâncă cu vedere la Lacul Ohrida și este atribuită autorului Evangheliei după Ioan, Ioan Teologul. Bisericile ortodoxe sunt adesea situate în locații geografice unice.",
+        attr3Title: "Cetatea lui Samuel",
+        attr4Title: "Sfântul Naum",
+        attr3Desc: "Fortăreața lui Samuel, simbolul orașului, fără de care caracterul și istoria sa urbană ar fi de neconceput, este una dintre cele mai mari fortărețe medievale din Macedonia. Cu bastioanele și turnurile sale defensive, aceasta acoperă întregul Deal Ohrida, care se ridică la 100 de metri deasupra lacului. Din toate părțile, cu excepția sudului, este înconjurată de turnuri defensive, lungi de aproximativ trei kilometri, care se extind până la Portul Ohrida.",
+        attr4Desc: "Mănăstirea Sfântul Naum este o mănăstire macedoneană situată lângă Ohrida. Istoria sa datează din secolul al XI-lea și merită cu siguranță o vizită. În apropiere (la doar câțiva metri) se află Lacul Ohrida, care oferă o priveliște frumoasă. După o plimbare lungă, vă recomandăm să mergeți la un restaurant pentru a mânca ceva. Singura taxă suplimentară este parcarea, care costă 0,80 euro. De remarcat este faptul că Lacul Ohrida este alimentat de izvoare și puteți face o plimbare cu barca pe apa cristalină.",
+        attr5Title: "Muzeul Golfului Oaselor",
+        attr5Desc: "Muzeul Plutitor, cunoscut și sub numele de Golful Oaselor, este un complex arheologic situat în situl arheologic Ploča Micov Kamen, lângă Gradište și Peštan, pe coasta Ohridei. Golful Oaselor, o reconstrucție autentică a unei case pe piloni, este o destinație populară pentru excursii de o zi și pentru unele dintre cele mai mici excursii.",
+      },
+    };
+
+    // Funkcija za prevajanje
+    function translate(lang) {
+      document.getElementById("main-title").textContent = translations[lang].mainTitle;
+      document.getElementById("wifi-button").textContent = translations[lang].wifi;
+      document.getElementById("apt-miki-title").textContent = translations[lang].aptMiki;
+      document.getElementById("apt-irena-title").textContent = translations[lang].aptIrena;
+      document.getElementById("attractions-title").textContent = translations[lang].attractionsTitle;
+      document.getElementById("attr1-title").textContent = translations[lang].attr1Title;
+      document.getElementById("attr1-desc").textContent = translations[lang].attr1Desc;
+      document.getElementById("attr2-title").textContent = translations[lang].attr2Title;
+      document.getElementById("attr2-desc").textContent = translations[lang].attr2Desc;
+      document.getElementById("attr3-title").textContent = translations[lang].attr3Title;
+      document.getElementById("attr4-title").textContent = translations[lang].attr4Title;
+      document.getElementById("attr3-desc").textContent = translations[lang].attr3Desc;
+      document.getElementById("attr4-desc").textContent = translations[lang].attr4Desc;
+      document.getElementById("attr5-title").textContent = translations[lang].attr5Title;
+      document.getElementById("attr5-desc").textContent = translations[lang].attr5Desc;
+    }
+
+    // Inicializacija jezika
+    const languageSelect = document.getElementById("language-select");
+    languageSelect.addEventListener("change", () => {
+      translate(languageSelect.value);
+    });
+
+    // Nastavi privzeti jezik na slovenščino
+    translate("sl");
+
+    // Wi-Fi button funkcija (lahko po želji dodaš dejansko povezavo)
+    document.getElementById("wifi-button").addEventListener("click", () => {
+      alert("WLAN: Tenda_CC0A38; PASSWORD: 112233445566");
+    });
+  </script>
+</body>
+</html>
